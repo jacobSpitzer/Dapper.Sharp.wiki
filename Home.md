@@ -1,7 +1,18 @@
-Welcome to the Dapper.TQuery wiki!
-
 <a name='assembly'></a>
 # Dapper.TQuery
+
+Welcome to the Dapper.TQuery wiki!
+
+##### Summary
+
+Dapper.TQuery is a C# based code library, allows you to communicate with any database the fastest way with easiest configuration, and strongly typed written.\
+This Library was created to replace complexity, Slow-performing, and diagnose issues. Learn more [Here from Tim Corey](https://www.iamtimcorey.com/blog/137806/entity-framework).\
+It is based on the Dapper library, with the following advantages:\
+Use Dapper with most of Linq methods as an [IQueryable](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.IQueryable 'System.Linq.IQueryable') object without downloading the records.\
+Use Code First feature, or/and modify the database from the code, with just one or two lines of code.\
+Use the fastest easiest way for CRUD (Create, Read, Update, and Delete) operations, Find by ID, bulk insert/update/delete even with Entity List.\
+Gives a strong typed coding experience, to querying the database similar to entity framework, and avoid spelling mistakes on table and field names.
+
 
 ## Contents
 
@@ -2562,20 +2573,3 @@ An [TQueryable\`1](#T-Dapper-TQuery-TQueryable`1 'Dapper.TQuery.TQueryable`1') i
 | Name | Description |
 | ---- | ----------- |
 | T |  |
-
-<a name='T-Dapper-TQuery-namespaceDoc'></a>
-## namespaceDoc `type`
-
-##### Namespace
-
-Dapper.TQuery
-
-##### Summary
-
-Communicate with any database the fastest way with easiest configuration, and strongly typed written.
-This Library was created to replace  complexity, Slow-performing, and diagnose issues. Learn more .
-It is based on the Dapper library, with the following advantages:
-Use Dapper with most of Linq methods as an [IQueryable](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Linq.IQueryable 'System.Linq.IQueryable') object without downloading the records. .
-Use Code First feature, or/and modify the database from the code, with just one or two lines of code.
-Use the fastest easiest way for CRUD (Create, Read, Update, and Delete) operations, Find by ID, bulk insert/update/delete even with Entity List.
-Gives a strong typed coding experience, to querying the database similar to entity framework, and avoid spelling mistakes on table and field names.
