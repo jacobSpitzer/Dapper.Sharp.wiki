@@ -1,0 +1,27 @@
+#### [Dapper.TQuery](index.md 'index')
+### [Dapper.TQuery](index.md#Dapper_TQuery 'Dapper.TQuery')
+## TQueryCrudExtensions Class
+Use the fastest easiest way for CRUD (Create, Read, Update, and Delete) operations, Find by ID, bulk insert/update/delete even with Entity List.  
+```csharp
+public static class TQueryCrudExtensions
+```
+
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; TQueryCrudExtensions  
+
+| Methods | |
+| :--- | :--- |
+| [Delete&lt;Table&gt;(TQueryable&lt;Table&gt;)](TQueryCrudExtensions_Delete_c8MVlXRzZnbp1la_GR5r3Q.md 'Dapper.TQuery.TQueryCrudExtensions.Delete&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;)') | Deletes all records of the TQuery recordset on the database table.  <br/> |
+| [Delete&lt;Table&gt;(TQueryable&lt;Table&gt;, Table, string)](TQueryCrudExtensions_Delete_f1KYhsuWvInzF7QfWTSa_g.md 'Dapper.TQuery.TQueryCrudExtensions.Delete&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, Table, string)') | Deletes an entity from table.<br/> |
+| [Delete&lt;Table&gt;(TQueryableExtended&lt;Table&gt;)](TQueryCrudExtensions_Delete_tOGos8mchZKUAXyi9lN85Q.md 'Dapper.TQuery.TQueryCrudExtensions.Delete&lt;Table&gt;(Dapper.TQuery.TQueryableExtended&lt;Table&gt;)') | Deletes all records of the TQuery recordset on the database table.  <br/> |
+| [DeleteList&lt;Table&gt;(TQueryable&lt;Table&gt;, List&lt;Table&gt;, string)](TQueryCrudExtensions_DeleteList_JYPBZEU+fJiKbsmgsa+55g.md 'Dapper.TQuery.TQueryCrudExtensions.DeleteList&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, System.Collections.Generic.List&lt;Table&gt;, string)') | Deletes a list of entities from table.<br/> |
+| [Find&lt;Table&gt;(TQueryable&lt;Table&gt;, long, string)](TQueryCrudExtensions_Find_VtWpRU4u9f4BU4FQdsMGSQ.md 'Dapper.TQuery.TQueryCrudExtensions.Find&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, long, string)') | Returns a single entity by a single id from table.<br/>Id must be marked with [Key] attribute.<br/> |
+| [Find&lt;Table&gt;(TQueryable&lt;Table&gt;, long[], string)](TQueryCrudExtensions_Find_E+jZAnYohMBLaRnVAeMysQ.md 'Dapper.TQuery.TQueryCrudExtensions.Find&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, long[], string)') | Returns a list of entities from table by a list of given ids.<br/>Id must be marked with [Key] attribute.<br/> |
+| [GetAll&lt;Table&gt;(TQueryable&lt;Table&gt;)](TQueryCrudExtensions_GetAll_Hx+Gc0xpuAzx0WU+2D1pgg.md 'Dapper.TQuery.TQueryCrudExtensions.GetAll&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;)') | Returns a list of all entities from table.<br/> |
+| [Insert&lt;Table&gt;(TQueryable&lt;Table&gt;, Table)](TQueryCrudExtensions_Insert_CoABZHF4CXN0_O39_8TZBw.md 'Dapper.TQuery.TQueryCrudExtensions.Insert&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, Table)') | Inserts an entity into table.<br/> |
+| [InsertAndReturnId&lt;Table&gt;(TQueryable&lt;Table&gt;, Table)](TQueryCrudExtensions_InsertAndReturnId_HpxaDhNHaBk56m7UNlnRVA.md 'Dapper.TQuery.TQueryCrudExtensions.InsertAndReturnId&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, Table)') | Inserts an entity into table and returns identity id.<br/> |
+| [InsertList&lt;Table&gt;(TQueryable&lt;Table&gt;, List&lt;Table&gt;)](TQueryCrudExtensions_InsertList_0hNKJ8HLyHXYXWRJblCD1Q.md 'Dapper.TQuery.TQueryCrudExtensions.InsertList&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, System.Collections.Generic.List&lt;Table&gt;)') | Inserts a list of entities into table.<br/> |
+| [InsertListAndReturnIds&lt;Table&gt;(TQueryable&lt;Table&gt;, List&lt;Table&gt;, string)](TQueryCrudExtensions_InsertListAndReturnIds_q_tRbiB9s8+xcMpSip9UxQ.md 'Dapper.TQuery.TQueryCrudExtensions.InsertListAndReturnIds&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, System.Collections.Generic.List&lt;Table&gt;, string)') | Inserts a list of entities into table and returns a list of identity ids.<br/> |
+| [Update&lt;Table&gt;(TQueryable&lt;Table&gt;, Expression&lt;Func&lt;Table,Table&gt;&gt;)](TQueryCrudExtensions_Update_MMlny54ZnKx8yi2uhWw_iw.md 'Dapper.TQuery.TQueryCrudExtensions.Update&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, System.Linq.Expressions.Expression&lt;System.Func&lt;Table,Table&gt;&gt;)') | Updates one or more columns on all records of the TQuery recordset to the database table by the predicate assignment(s).  <br/> |
+| [Update&lt;Table&gt;(TQueryable&lt;Table&gt;, Table, string)](TQueryCrudExtensions_Update_SIykhQKQpb7CtXSLtcz+Dw.md 'Dapper.TQuery.TQueryCrudExtensions.Update&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, Table, string)') | Updates an entity in table.<br/> |
+| [Update&lt;Table&gt;(TQueryableExtended&lt;Table&gt;, Expression&lt;Func&lt;Table,Table&gt;&gt;)](TQueryCrudExtensions_Update_8ptvJeu7jTSFfxPme7rmVA.md 'Dapper.TQuery.TQueryCrudExtensions.Update&lt;Table&gt;(Dapper.TQuery.TQueryableExtended&lt;Table&gt;, System.Linq.Expressions.Expression&lt;System.Func&lt;Table,Table&gt;&gt;)') | Updates one or more columns on all records of the TQuery recordset to the database table by the predicate assignment(s).  <br/> |
+| [UpdateList&lt;Table&gt;(TQueryable&lt;Table&gt;, List&lt;Table&gt;, string)](TQueryCrudExtensions_UpdateList_zEcO5exNzgtu2yAybII8ig.md 'Dapper.TQuery.TQueryCrudExtensions.UpdateList&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, System.Collections.Generic.List&lt;Table&gt;, string)') | Updates a list of entities in table.<br/> |

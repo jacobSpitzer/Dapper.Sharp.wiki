@@ -1,0 +1,25 @@
+#### [Dapper.TQuery](index.md 'index')
+### [Dapper.TQuery](index.md#Dapper_TQuery 'Dapper.TQuery').[TQueryLinqExtensions](TQueryLinqExtensions.md 'Dapper.TQuery.TQueryLinqExtensions')
+## TQueryLinqExtensions.Top&lt;Table&gt;(TQueryable&lt;Table&gt;, int) Method
+Returns a specified number of contiguous records from the start of a TQuery recordset.  
+```csharp
+public static Dapper.TQuery.TQueryable<Table> Top<Table>(this Dapper.TQuery.TQueryable<Table> tQuery, int count);
+```
+#### Type parameters
+<a name='Dapper_TQuery_TQueryLinqExtensions_Top_Table_(Dapper_TQuery_TQueryable_Table__int)_Table'></a>
+`Table`  
+The type of the records of table class. need to be a class with the [Table("")] attribute.
+  
+#### Parameters
+<a name='Dapper_TQuery_TQueryLinqExtensions_Top_Table_(Dapper_TQuery_TQueryable_Table__int)_tQuery'></a>
+`tQuery` [Dapper.TQuery.TQueryable&lt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;')[Table](TQueryLinqExtensions_Top_57rHqzstXaL699Chbj0blw.md#Dapper_TQuery_TQueryLinqExtensions_Top_Table_(Dapper_TQuery_TQueryable_Table__int)_Table 'Dapper.TQuery.TQueryLinqExtensions.Top&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, int).Table')[&gt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;')  
+An [TQueryable&lt;T&gt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;') that contains the queryable table to apply the predicate to.  
+  
+<a name='Dapper_TQuery_TQueryLinqExtensions_Top_Table_(Dapper_TQuery_TQueryable_Table__int)_count'></a>
+`count` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The number of records to return.
+  
+#### Returns
+[Dapper.TQuery.TQueryable&lt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;')[Table](TQueryLinqExtensions_Top_57rHqzstXaL699Chbj0blw.md#Dapper_TQuery_TQueryLinqExtensions_Top_Table_(Dapper_TQuery_TQueryable_Table__int)_Table 'Dapper.TQuery.TQueryLinqExtensions.Top&lt;Table&gt;(Dapper.TQuery.TQueryable&lt;Table&gt;, int).Table')[&gt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;')  
+An [TQueryable&lt;T&gt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;') that contains the specified number of records from  
+            the start of TQuery recordset.
