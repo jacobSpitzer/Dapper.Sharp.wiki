@@ -7,6 +7,6 @@
 
 [home]: https://github.com/jacobSpitzer/Dapper.TQuery/wiki/Home
 [start]: https://github.com/jacobSpitzer/Dapper.TQuery/wiki/TQueryStartExtensions 'Dapper.TQuery.TQueryStartExtensions'
-[table]: https://github.com/jacobSpitzer/Dapper.TQuery/wiki/TQueryStartExtensions 'Dapper.TQuery.TQueryStartExtensions'
-[linq]: https://github.com/jacobSpitzer/Dapper.TQuery/wiki/TQueryStartExtensions 'Dapper.TQuery.TQueryStartExtensions'
-[crud]: https://github.com/jacobSpitzer/Dapper.TQuery/wiki/TQueryStartExtensions 'Dapper.TQuery.TQueryStartExtensions'
+[table]: https://github.com/jacobSpitzer/Dapper.TQuery/wiki/TQueryTableExtensions 'Dapper.TQuery.TQueryTableExtensions'
+[linq]: https://github.com/jacobSpitzer/Dapper.TQuery/wiki/TQueryLinqExtensions 'Dapper.TQuery.TQueryLinqExtensions'
+[crud]: https://github.com/jacobSpitzer/Dapper.TQuery/wiki/TQueryCrudExtensions 'Dapper.TQuery.TQueryCrudExtensions'
