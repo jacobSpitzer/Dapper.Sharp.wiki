@@ -45,7 +45,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 | [ToSqlString()](TQueryExecute_T__ToSqlString() 'Dapper.TQuery.TQueryExecute&lt;T&gt;.ToSqlString()') | Returns the TQuery generated Sql command.<br/> To modify the Sql command manually, use the TQueryExtended method, and then use the ModifySqlString or ReplaceInSqlString method.  |
 | **TQueryDb** | **TQuery extension methods for the database** |
 | [TQueryDb&lt;Table&gt;(SqlConnection, SqlDialect)](TQueryStartExtensions_TQueryDb_C4xrkIJaDJqHBr9PYG0I8w 'Dapper.TQuery.TQueryStartExtensions.TQueryDb&lt;Table&gt;(SqlConnection, Dapper.TQuery.SqlDialect)') | Initializes a new instance of the [TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase') class.  |
-| [Execute()](TQueryDatabase_Execute() 'Dapper.TQuery.TQueryDatabase.Execute()') | Execute TQuery SQL command, and returns the number of rows affected.  |
+| [Execute()](TQueryDatabase_Execute() 'Dapper.TQuery.TQueryDatabase.Execute()') | Execute TQuery SQL command.  |
 | [ExecuteAsync()](TQueryDatabase_ExecuteAsync() 'Dapper.TQuery.TQueryDatabase.ExecuteAsync()') | Execute TQuery SQL command asynchronously using Task.  |
 | **TQueryExtended&lt;Table&gt;** | **Advanced TQuery extension methods for tables** |
 | [TQueryExtended&lt;Table&gt;(SqlConnection, SqlDialect)](TQueryStartExtensions_TQueryExtended_XG_puWLnbre7BgExSzW_Rg 'Dapper.TQuery.TQueryStartExtensions.TQueryExtended&lt;Table&gt;(SqlConnection, Dapper.TQuery.SqlDialect)') | Initializes a new instance of the [TQueryableExtended&lt;T&gt;](TQueryableExtended_T_ 'Dapper.TQuery.TQueryableExtended&lt;T&gt;') class when taken a class type that contains the [Table] attribute.  |
