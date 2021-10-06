@@ -3,7 +3,7 @@
 ## TQueryStartExtensions.TQueryDb&lt;Table&gt;(SqlConnection, SqlDialect) Method
 Initializes a new instance of the [TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase') class.
 ```csharp
-public static Dapper.TQuery.TQueryDatabase TQueryDb<Table>(this SqlConnection sqlConnection, Dapper.TQuery.SqlDialect sqlDialect=Dapper.TQuery.SqlDialect.SqlServer);
+public static Dapper.TQuery.TQueryDatabase TQueryDb(this SqlConnection sqlConnection, Dapper.TQuery.SqlDialect sqlDialect=Dapper.TQuery.SqlDialect.SqlServer);
 ```
 #### Type parameters
 <a name='Dapper_TQuery_TQueryStartExtensions_TQueryDb_Table_(SqlConnection_Dapper_TQuery_SqlDialect)_Table'></a>
