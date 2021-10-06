@@ -1,5 +1,5 @@
 #### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
+### [Getting-Started](Home#Getting-Started 'Getting-Started')
 
 First create a class
 ```sh
