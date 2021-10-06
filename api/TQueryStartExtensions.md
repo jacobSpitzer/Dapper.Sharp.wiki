@@ -1,5 +1,25 @@
 #### [Dapper.TQuery](Home 'Home')
 ### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
+
+First create a class
+```sh
+[Table("Sample")]
+public class Sample
+{
+    public int Id { get; set; }
+    public string Field { get; set; }
+}
+```
+
+and then:
+
+```sh
+// Create a SqlConnection
+var con = new SqlConnection("Server=YOUR.SERVER.COM; Database=DATABASE_NAME; User ID=USER_ID;Password=*******; Trusted_Connection=False; MultipleActiveResultSets=True");
+// Get all records from the Sample Table
+con.TQuery<Sample>().GetAll();          
+```
+
 ## TQueryStartExtensions Class
 The start point of using this library.
 Initialize a new [TQueryable&lt;T&gt;](TQueryable_T_ 'Dapper.TQuery.TQueryable&lt;T&gt;') instanse, to query and/or modify the table with TQuery method extensions.
