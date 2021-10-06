@@ -1,7 +1,7 @@
-#### [Dapper.TQuery](Home.md 'Home')
-### [Dapper.TQuery](Home.md#Dapper_TQuery 'Dapper.TQuery').[TQueryTableExtensions](TQueryTableExtensions.md 'Dapper.TQuery.TQueryTableExtensions')
+#### [Dapper.TQuery](Home 'Home')
+### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery').[TQueryTableExtensions](TQueryTableExtensions 'Dapper.TQuery.TQueryTableExtensions')
 ## TQueryTableExtensions.CompareDb Class
-An object that contains comperasion information between code table fields, properties, and server database table defenitions.   
+An object that contains comperasion information between code table fields, properties, and server database table defenitions. 
 ```csharp
 public class TQueryTableExtensions.CompareDb
 ```
@@ -10,7 +10,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Properties
 <a name='Dapper_TQuery_TQueryTableExtensions_CompareDb_CodeField'></a>
 ## TQueryTableExtensions.CompareDb.CodeField Property
-Field name on code class  
+Field name on code class
 ```csharp
 public string CodeField { get; set; }
 ```
@@ -19,7 +19,7 @@ public string CodeField { get; set; }
   
 <a name='Dapper_TQuery_TQueryTableExtensions_CompareDb_CodeType'></a>
 ## TQueryTableExtensions.CompareDb.CodeType Property
-Field type on code class  
+Field type on code class
 ```csharp
 public System.Type CodeType { get; set; }
 ```
@@ -28,7 +28,7 @@ public System.Type CodeType { get; set; }
   
 <a name='Dapper_TQuery_TQueryTableExtensions_CompareDb_Description'></a>
 ## TQueryTableExtensions.CompareDb.Description Property
-Description of difference if any.  
+Description of difference if any.
 ```csharp
 public string Description { get; set; }
 ```
@@ -37,7 +37,7 @@ public string Description { get; set; }
   
 <a name='Dapper_TQuery_TQueryTableExtensions_CompareDb_ServerField'></a>
 ## TQueryTableExtensions.CompareDb.ServerField Property
-Field name on server  
+Field name on server
 ```csharp
 public string ServerField { get; set; }
 ```
@@ -46,7 +46,7 @@ public string ServerField { get; set; }
   
 <a name='Dapper_TQuery_TQueryTableExtensions_CompareDb_ServerType'></a>
 ## TQueryTableExtensions.CompareDb.ServerType Property
-Field type on server  
+Field type on server
 ```csharp
 public System.Type ServerType { get; set; }
 ```
@@ -55,7 +55,7 @@ public System.Type ServerType { get; set; }
   
 <a name='Dapper_TQuery_TQueryTableExtensions_CompareDb_TableName'></a>
 ## TQueryTableExtensions.CompareDb.TableName Property
-Table name  
+Table name
 ```csharp
 public string TableName { get; set; }
 ```

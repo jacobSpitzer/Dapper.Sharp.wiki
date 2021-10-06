@@ -1,8 +1,8 @@
-#### [Dapper.TQuery](Home.md 'Home')
-### [Dapper.TQuery](Home.md#Dapper_TQuery 'Dapper.TQuery')
+#### [Dapper.TQuery](Home 'Home')
+### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
 ## TQueryDatabase Class
-An [TQueryDatabase](TQueryDatabase.md 'Dapper.TQuery.TQueryDatabase') instanse which will be used to handle with all tables at once on the Database with Dapper.TQuery method extensions.  
-<br/>Like create/drop all tables, get all table defenitions and compare with the code tables, and more.  
+An [TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase') instanse which will be used to handle with all tables at once on the Database with Dapper.TQuery method extensions.
+<br/>Like create/drop all tables, get all table defenitions and compare with the code tables, and more.
 ```csharp
 public class TQueryDatabase
 ```
@@ -11,14 +11,14 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Methods
 <a name='Dapper_TQuery_TQueryDatabase_Execute()'></a>
 ## TQueryDatabase.Execute() Method
-Execute TQuery SQL command.  
+Execute TQuery SQL command.
 ```csharp
 public void Execute();
 ```
   
 <a name='Dapper_TQuery_TQueryDatabase_ExecuteAsync()'></a>
 ## TQueryDatabase.ExecuteAsync() Method
-Execute TQuery SQL command asynchronously using Task.  
+Execute TQuery SQL command asynchronously using Task.
 ```csharp
 public System.Threading.Tasks.Task<int> ExecuteAsync();
 ```

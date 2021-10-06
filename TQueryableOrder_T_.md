@@ -1,7 +1,7 @@
-#### [Dapper.TQuery](Home.md 'Home')
-### [Dapper.TQuery](Home.md#Dapper_TQuery 'Dapper.TQuery')
+#### [Dapper.TQuery](Home 'Home')
+### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
 ## TQueryableOrder&lt;T&gt; Class
-An [TQueryableOrder&lt;T&gt;](TQueryableOrder_T_.md 'Dapper.TQuery.TQueryableOrder&lt;T&gt;') instanse which will be used for the 'Order' method extensions.  
+An [TQueryableOrder&lt;T&gt;](TQueryableOrder_T_ 'Dapper.TQuery.TQueryableOrder&lt;T&gt;') instanse which will be used for the 'Order' method extensions.
 ```csharp
 public class TQueryableOrder<T> : Dapper.TQuery.TQueryGet<T>
 ```
@@ -10,4 +10,4 @@ public class TQueryableOrder<T> : Dapper.TQuery.TQueryGet<T>
 `T`  
   
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Dapper.TQuery.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1')[T](TQueryableOrder_T_.md#Dapper_TQuery_TQueryableOrder_T__T 'Dapper.TQuery.TQueryableOrder&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1') &#129106; [Dapper.TQuery.TQueryGet&lt;](TQueryGet_T_.md 'Dapper.TQuery.TQueryGet&lt;T&gt;')[T](TQueryableOrder_T_.md#Dapper_TQuery_TQueryableOrder_T__T 'Dapper.TQuery.TQueryableOrder&lt;T&gt;.T')[&gt;](TQueryGet_T_.md 'Dapper.TQuery.TQueryGet&lt;T&gt;') &#129106; TQueryableOrder&lt;T&gt;  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Dapper.TQuery.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1')[T](TQueryableOrder_T_#Dapper_TQuery_TQueryableOrder_T__T 'Dapper.TQuery.TQueryableOrder&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1') &#129106; [Dapper.TQuery.TQueryGet&lt;](TQueryGet_T_ 'Dapper.TQuery.TQueryGet&lt;T&gt;')[T](TQueryableOrder_T_#Dapper_TQuery_TQueryableOrder_T__T 'Dapper.TQuery.TQueryableOrder&lt;T&gt;.T')[&gt;](TQueryGet_T_ 'Dapper.TQuery.TQueryGet&lt;T&gt;') &#129106; TQueryableOrder&lt;T&gt;  

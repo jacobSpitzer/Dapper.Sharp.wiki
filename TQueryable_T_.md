@@ -1,7 +1,7 @@
-#### [Dapper.TQuery](Home.md 'Home')
-### [Dapper.TQuery](Home.md#Dapper_TQuery 'Dapper.TQuery')
+#### [Dapper.TQuery](Home 'Home')
+### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
 ## TQueryable&lt;T&gt; Class
-An [TQueryable&lt;T&gt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;') instanse which will be used to query and/or modify the Database with Dapper.TQuery method extensions.  
+An [TQueryable&lt;T&gt;](TQueryable_T_ 'Dapper.TQuery.TQueryable&lt;T&gt;') instanse which will be used to query and/or modify the Database with Dapper.TQuery method extensions.
 ```csharp
 public class TQueryable<T> : Dapper.TQuery.TQueryGet<T>
 ```
@@ -10,4 +10,4 @@ public class TQueryable<T> : Dapper.TQuery.TQueryGet<T>
 `T`  
   
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Dapper.TQuery.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1')[T](TQueryable_T_.md#Dapper_TQuery_TQueryable_T__T 'Dapper.TQuery.TQueryable&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1') &#129106; [Dapper.TQuery.TQueryGet&lt;](TQueryGet_T_.md 'Dapper.TQuery.TQueryGet&lt;T&gt;')[T](TQueryable_T_.md#Dapper_TQuery_TQueryable_T__T 'Dapper.TQuery.TQueryable&lt;T&gt;.T')[&gt;](TQueryGet_T_.md 'Dapper.TQuery.TQueryGet&lt;T&gt;') &#129106; TQueryable&lt;T&gt;  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Dapper.TQuery.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1')[T](TQueryable_T_#Dapper_TQuery_TQueryable_T__T 'Dapper.TQuery.TQueryable&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1') &#129106; [Dapper.TQuery.TQueryGet&lt;](TQueryGet_T_ 'Dapper.TQuery.TQueryGet&lt;T&gt;')[T](TQueryable_T_#Dapper_TQuery_TQueryable_T__T 'Dapper.TQuery.TQueryable&lt;T&gt;.T')[&gt;](TQueryGet_T_ 'Dapper.TQuery.TQueryGet&lt;T&gt;') &#129106; TQueryable&lt;T&gt;  
