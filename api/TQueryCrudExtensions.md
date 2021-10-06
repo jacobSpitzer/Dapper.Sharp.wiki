@@ -2,9 +2,6 @@
 ### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
 ## TQueryCrudExtensions Class
 Use the fastest easiest way for CRUD (Create, Read, Update, and Delete) operations, Find by ID, bulk insert/update/delete even with Entity List.
-```csharp
-public static class TQueryCrudExtensions
-```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; TQueryCrudExtensions  
 

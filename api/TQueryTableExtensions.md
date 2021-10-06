@@ -3,9 +3,7 @@
 ## TQueryTableExtensions Class
 Handle table defenitions, create/modify/delete tables based on the code table classes, and compare between server database and code tables, and more.
 <br/>Use Code First feature, or/and modify the database from the code, with just one or two lines of code.
-```csharp
-public static class TQueryTableExtensions
-```
+
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; TQueryTableExtensions  
 
