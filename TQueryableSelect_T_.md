@@ -1,5 +1,5 @@
-#### [Dapper.TQuery](index.md 'index')
-### [Dapper.TQuery](index.md#Dapper_TQuery 'Dapper.TQuery')
+#### [Dapper.TQuery](Home.md 'Home')
+### [Dapper.TQuery](Home.md#Dapper_TQuery 'Dapper.TQuery')
 ## TQueryableSelect&lt;T&gt; Class
 An [TQueryableSelect&lt;T&gt;](TQueryableSelect_T_.md 'Dapper.TQuery.TQueryableSelect&lt;T&gt;') instanse which will be used for the 'Select' method extensions.  
 ```csharp

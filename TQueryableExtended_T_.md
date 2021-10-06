@@ -1,5 +1,5 @@
-#### [Dapper.TQuery](index.md 'index')
-### [Dapper.TQuery](index.md#Dapper_TQuery 'Dapper.TQuery')
+#### [Dapper.TQuery](Home.md 'Home')
+### [Dapper.TQuery](Home.md#Dapper_TQuery 'Dapper.TQuery')
 ## TQueryableExtended&lt;T&gt; Class
 An [TQueryableExtended&lt;T&gt;](TQueryableExtended_T_.md 'Dapper.TQuery.TQueryableExtended&lt;T&gt;') instanse which will be used to query and/or modify the Database with TQuery method extensions with advanced options of the TQuery library, to read/modify the generated SQL command, and more.  
 ```csharp

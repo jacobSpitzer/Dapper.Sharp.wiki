@@ -1,5 +1,5 @@
-#### [Dapper.TQuery](index.md 'index')
-### [Dapper.TQuery](index.md#Dapper_TQuery 'Dapper.TQuery')
+#### [Dapper.TQuery](Home.md 'Home')
+### [Dapper.TQuery](Home.md#Dapper_TQuery 'Dapper.TQuery')
 ## TQueryableDelete&lt;T&gt; Class
 An [TQueryableDelete&lt;T&gt;](TQueryableDelete_T_.md 'Dapper.TQuery.TQueryableDelete&lt;T&gt;') instanse which will be used for the 'Delete' method extensions.  
 ```csharp

@@ -1,5 +1,5 @@
-#### [Dapper.TQuery](index.md 'index')
-### [Dapper.TQuery](index.md#Dapper_TQuery 'Dapper.TQuery')
+#### [Dapper.TQuery](Home.md 'Home')
+### [Dapper.TQuery](Home.md#Dapper_TQuery 'Dapper.TQuery')
 ## TQueryableUpdate&lt;T&gt; Class
 An [TQueryableUpdate&lt;T&gt;](TQueryableUpdate_T_.md 'Dapper.TQuery.TQueryableUpdate&lt;T&gt;') instanse which will be used for the 'Update' method extensions.  
 ```csharp

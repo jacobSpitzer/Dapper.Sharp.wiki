@@ -1,16 +1,10 @@
-#### [Dapper.TQuery](index.md 'index')
+#### [Dapper.TQuery](Home.md 'Home')
 ### Namespaces
 <a name='Dapper_TQuery'></a>
 ## Dapper.TQuery Namespace
 
 | Classes | |
 | :--- | :--- |
-| [Evaluator](Evaluator.md 'Dapper.TQuery.Evaluator') |  |
-| [Evaluator.Nominator](Evaluator_Nominator.md 'Dapper.TQuery.Evaluator.Nominator') | Performs bottom-up analysis to determine which nodes can possibly<br/>be part of an evaluated sub-tree.<br/> |
-| [Evaluator.SubtreeEvaluator](Evaluator_SubtreeEvaluator.md 'Dapper.TQuery.Evaluator.SubtreeEvaluator') | Evaluates and replaces sub-trees when first candidate is reached (top-down)<br/> |
-| [ExpressionToSQLExtensions](ExpressionToSQLExtensions.md 'Dapper.TQuery.ExpressionToSQLExtensions') |  |
-| [FieldAttributes](FieldAttributes.md 'Dapper.TQuery.FieldAttributes') |  |
-| [FieldAttributes.AutoIncrementAttribute](FieldAttributes_AutoIncrementAttribute.md 'Dapper.TQuery.FieldAttributes.AutoIncrementAttribute') | Auto Increment Attribute.<br/><br/>Auto-increment allows a unique number to be generated automatically when a new record is inserted into a table. <br/>Often this is the primary key field that we would like to be created automatically every time a new record is inserted.<br/> |
 | [namespaceDoc](namespaceDoc.md 'Dapper.TQuery.namespaceDoc') | Communicate with any database the fastest way with easiest configuration, and strongly typed written.<br/><br/>This Library was created to replace [Entity Framework](https://docs.microsoft.com/en-us/ef/ 'https://docs.microsoft.com/en-us/ef/') complexity, Slow-performing, and diagnose issues. Learn more [here](https://www.iamtimcorey.com/blog/137806/entity-framework 'https://www.iamtimcorey.com/blog/137806/entity-framework').<br/><br/>It is based on the Dapper library, with the following advantages:<br/><br/>Use Dapper with most of Linq methods as an [System.Linq.IQueryable](https://docs.microsoft.com/en-us/dotnet/api/System.Linq.IQueryable 'System.Linq.IQueryable') object without downloading the records. [Dapper.NET and IQueryable issue](https://stackoverflow.com/q/27563096/6509536 'https://stackoverflow.com/q/27563096/6509536').<br/><br/>Use Code First feature, or/and modify the database from the code, with just one or two lines of code.<br/><br/>Use the fastest easiest way for CRUD (Create, Read, Update, and Delete) operations, Find by ID, bulk insert/update/delete even with Entity List.<br/><br/>Gives a strong typed coding experience, to querying the database similar to entity framework, and avoid spelling mistakes on table and field names.<br/> |
 | [TQueryable&lt;T&gt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;') | An [TQueryable&lt;T&gt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;') instanse which will be used to query and/or modify the Database with Dapper.TQuery method extensions.<br/> |
 | [TQueryableBool&lt;T&gt;](TQueryableBool_T_.md 'Dapper.TQuery.TQueryableBool&lt;T&gt;') | An [TQueryableBool&lt;T&gt;](TQueryableBool_T_.md 'Dapper.TQuery.TQueryableBool&lt;T&gt;') instanse which will be used for the 'Boolean' method extensions.<br/> |
@@ -30,9 +24,59 @@
 | [TQueryStartExtensions](TQueryStartExtensions.md 'Dapper.TQuery.TQueryStartExtensions') | The start point of using this library.<br/><br/><br/>Initialize a new [TQueryable&lt;T&gt;](TQueryable_T_.md 'Dapper.TQuery.TQueryable&lt;T&gt;') instanse, to query and/or modify the table with TQuery method extensions.<br/>Or [TQueryableExtended&lt;T&gt;](TQueryableExtended_T_.md 'Dapper.TQuery.TQueryableExtended&lt;T&gt;') instanse, for more advanced options.<br/><br/><br/>Initialize a new [TQueryDatabase](TQueryDatabase.md 'Dapper.TQuery.TQueryDatabase') instanse, to modify the Database table defenitions with TQuery method extensions.<br/>Or [TQueryDatabaseExtended](TQueryDatabaseExtended.md 'Dapper.TQuery.TQueryDatabaseExtended') instanse, for more advanced options.<br/> |
 | [TQueryTableExtensions](TQueryTableExtensions.md 'Dapper.TQuery.TQueryTableExtensions') | Handle table defenitions, create/modify/delete tables based on the code table classes, and compare between server database and code tables, and more.<br/><br/>Use Code First feature, or/and modify the database from the code, with just one or two lines of code.<br/> |
 | [TQueryTableExtensions.CompareDb](TQueryTableExtensions_CompareDb.md 'Dapper.TQuery.TQueryTableExtensions.CompareDb') | An object that contains comperasion information between code table fields, properties, and server database table defenitions. <br/> |
+### Enums
+<a name='Dapper_TQuery_JoinType'></a>
+## JoinType Enum
+SQL Join Type enumeration  
+```csharp
+public enum JoinType
 
-| Enums | |
-| :--- | :--- |
-| [JoinType](JoinType.md 'Dapper.TQuery.JoinType') | SQL Join Type enumeration<br/> |
-| [SqlDialect](SqlDialect.md 'Dapper.TQuery.SqlDialect') | SQL dialect enumeration<br/> |
+```
+#### Fields
+<a name='Dapper_TQuery_JoinType_FullJoin'></a>
+`FullJoin` 3  
+FULL (OUTER) JOIN: Returns all records when there is a match in either left or right table  
+  
+<a name='Dapper_TQuery_JoinType_InnerJoin'></a>
+`InnerJoin` 0  
+(INNER) JOIN: Returns records that have matching values in both tables  
+  
+<a name='Dapper_TQuery_JoinType_LeftJoin'></a>
+`LeftJoin` 1  
+LEFT (OUTER) JOIN: Returns all records from the left table, and the matched records from the right table  
+  
+<a name='Dapper_TQuery_JoinType_RightJoin'></a>
+`RightJoin` 2  
+RIGHT (OUTER) JOIN: Returns all records from the right table, and the matched records from the left table  
+  
+  
+<a name='Dapper_TQuery_SqlDialect'></a>
+## SqlDialect Enum
+SQL dialect enumeration  
+```csharp
+public enum SqlDialect
+
+```
+#### Fields
+<a name='Dapper_TQuery_SqlDialect_MySql'></a>
+`MySql` 1  
+MySql  
+  
+<a name='Dapper_TQuery_SqlDialect_Oracle'></a>
+`Oracle` 2  
+Oracle  
+  
+<a name='Dapper_TQuery_SqlDialect_PostgreSql'></a>
+`PostgreSql` 4  
+PostgreSql  
+  
+<a name='Dapper_TQuery_SqlDialect_SQLite'></a>
+`SQLite` 3  
+SQLite  
+  
+<a name='Dapper_TQuery_SqlDialect_SqlServer'></a>
+`SqlServer` 0  
+MS SQL Server  
+  
+  
   
