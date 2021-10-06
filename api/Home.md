@@ -16,6 +16,20 @@ It is based on the Dapper library, with the following advantages:
 * Gives a strong typed coding experience, to querying the database similar to entity framework, and avoid spelling mistakes on table and field names.
 
 <br/>
+## Installation
+Install with the Package Manager Console in Visual Studio (PowerShell)
+
+```sh
+PM> Install-Package Dapper.TQuery
+
+```
+
+Install via Dotnet CLI
+
+```sh
+dotnet add package Dapper.TQuery
+
+```
 
 
 | Classes | Description |
