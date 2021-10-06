@@ -16,6 +16,8 @@ It is based on the Dapper library, with the following advantages:
 * Gives a strong typed coding experience, to querying the database similar to entity framework, and avoid spelling mistakes on table and field names.
 
 <br/>
+
+
 | Classes | Description |
 | :--- | :--- |
 | [TQueryStartExtensions](TQueryStartExtensions 'Dapper.TQuery.TQueryStartExtensions') | The start point of using this library. <br/> Initialize a new [TQueryable&lt;T&gt;](TQueryable_T_ 'Dapper.TQuery.TQueryable&lt;T&gt;') instanse, to query and/or modify the table with TQuery method extensions. Or [TQueryableExtended&lt;T&gt;](TQueryableExtended_T_ 'Dapper.TQuery.TQueryableExtended&lt;T&gt;') instanse, for more advanced options. <br/> Initialize a new [TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase') instanse, to modify the Database table defenitions with TQuery method extensions. Or [TQueryDatabaseExtended](TQueryDatabaseExtended 'Dapper.TQuery.TQueryDatabaseExtended') instanse, for more advanced options.  |
