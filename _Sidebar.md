@@ -1,4 +1,4 @@
-# My menu
+# Dapper.TQuery Wiki 
 * [Home][home]
 * [Getting Started][start]
 * [Table & Database][table]
