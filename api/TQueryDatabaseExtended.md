@@ -1,7 +1,7 @@
-#### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
+#### [DbEasyConnect](Home 'Home')
+### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect')
 ## TQueryDatabaseExtended Class
-An [TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase') instanse which will be used to handle with all tables at once on the Database with Dapper.TQuery method extensions, with some advanced options of the TQuery library, to read/modify the generated SQL command, and more.
+An [TQueryDatabase](TQueryDatabase 'DbEasyConnect.TQueryDatabase') instanse which will be used to handle with all tables at once on the Database with DbEasyConnect method extensions, with some advanced options of the TQuery library, to read/modify the generated SQL command, and more.
 ```csharp
 public class TQueryDatabaseExtended
 ```
@@ -10,5 +10,5 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 | Methods | |
 | :--- | :--- |
-| [Execute()](TQueryDatabaseExtended_Execute() 'Dapper.TQuery.TQueryDatabaseExtended.Execute()') | Execute TQuery SQL command.  |
-| [ExecuteAsync()](TQueryDatabaseExtended_ExecuteAsync() 'Dapper.TQuery.TQueryDatabaseExtended.ExecuteAsync()') | Execute TQuery SQL command asynchronously using Task.  |
+| [Execute()](TQueryDatabaseExtended_Execute() 'DbEasyConnect.TQueryDatabaseExtended.Execute()') | Execute TQuery SQL command.  |
+| [ExecuteAsync()](TQueryDatabaseExtended_ExecuteAsync() 'DbEasyConnect.TQueryDatabaseExtended.ExecuteAsync()') | Execute TQuery SQL command asynchronously using Task.  |

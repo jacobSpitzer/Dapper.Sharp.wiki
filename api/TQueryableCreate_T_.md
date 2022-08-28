@@ -1,13 +1,13 @@
-#### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
-## TQueryableCreate&lt;T&gt; Class
-An [TQueryableCreate&lt;T&gt;](TQueryableCreate_T_ 'Dapper.TQuery.TQueryableCreate&lt;T&gt;') instanse which will be used for all 'Create/Modify/Delete Table' method extensions.
+#### [DbEasyConnect](Home 'Home')
+### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect')
+## DbEcCreate&lt;T&gt; Class
+An [DbEcCreate&lt;T&gt;](DbEcCreate_T_ 'DbEasyConnect.DbEcCreate&lt;T&gt;') instanse which will be used for all 'Create/Modify/Delete Table' method extensions.
 ```csharp
-public class TQueryableCreate<T> : Dapper.TQuery.TQueryExecute<T>
+public class DbEcCreate<T> : DbEasyConnect.TQueryExecute<T>
 ```
 #### Type parameters
-<a name='Dapper_TQuery_TQueryableCreate_T__T'></a>
+<a name='Dapper_TQuery_DbEcCreate_T__T'></a>
 `T`  
   
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Dapper.TQuery.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1')[T](TQueryableCreate_T_#Dapper_TQuery_TQueryableCreate_T__T 'Dapper.TQuery.TQueryableCreate&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1') &#129106; [Dapper.TQuery.TQueryExecute&lt;](TQueryExecute_T_ 'Dapper.TQuery.TQueryExecute&lt;T&gt;')[T](TQueryableCreate_T_#Dapper_TQuery_TQueryableCreate_T__T 'Dapper.TQuery.TQueryableCreate&lt;T&gt;.T')[&gt;](TQueryExecute_T_ 'Dapper.TQuery.TQueryExecute&lt;T&gt;') &#129106; TQueryableCreate&lt;T&gt;  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [DbEasyConnect.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/DbEasyConnect.TQuery-1 'DbEasyConnect.TQuery`1')[T](DbEcCreate_T_#Dapper_TQuery_DbEcCreate_T__T 'DbEasyConnect.DbEcCreate&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/DbEasyConnect.TQuery-1 'DbEasyConnect.TQuery`1') &#129106; [DbEasyConnect.TQueryExecute&lt;](TQueryExecute_T_ 'DbEasyConnect.TQueryExecute&lt;T&gt;')[T](DbEcCreate_T_#Dapper_TQuery_DbEcCreate_T__T 'DbEasyConnect.DbEcCreate&lt;T&gt;.T')[&gt;](TQueryExecute_T_ 'DbEasyConnect.TQueryExecute&lt;T&gt;') &#129106; DbEcCreate&lt;T&gt;  

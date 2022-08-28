@@ -1,13 +1,13 @@
-#### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
-## TQueryableSelect&lt;T&gt; Class
-An [TQueryableSelect&lt;T&gt;](TQueryableSelect_T_ 'Dapper.TQuery.TQueryableSelect&lt;T&gt;') instanse which will be used for the 'Select' method extensions.
+#### [DbEasyConnect](Home 'Home')
+### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect')
+## DbEcSelect&lt;T&gt; Class
+An [DbEcSelect&lt;T&gt;](DbEcSelect_T_ 'DbEasyConnect.DbEcSelect&lt;T&gt;') instanse which will be used for the 'Select' method extensions.
 ```csharp
-public class TQueryableSelect<T> : Dapper.TQuery.TQueryGet<T>
+public class DbEcSelect<T> : DbEasyConnect.TQueryGet<T>
 ```
 #### Type parameters
-<a name='Dapper_TQuery_TQueryableSelect_T__T'></a>
+<a name='Dapper_TQuery_DbEcSelect_T__T'></a>
 `T`  
   
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Dapper.TQuery.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1')[T](TQueryableSelect_T_#Dapper_TQuery_TQueryableSelect_T__T 'Dapper.TQuery.TQueryableSelect&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1') &#129106; [Dapper.TQuery.TQueryGet&lt;](TQueryGet_T_ 'Dapper.TQuery.TQueryGet&lt;T&gt;')[T](TQueryableSelect_T_#Dapper_TQuery_TQueryableSelect_T__T 'Dapper.TQuery.TQueryableSelect&lt;T&gt;.T')[&gt;](TQueryGet_T_ 'Dapper.TQuery.TQueryGet&lt;T&gt;') &#129106; TQueryableSelect&lt;T&gt;  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [DbEasyConnect.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/DbEasyConnect.TQuery-1 'DbEasyConnect.TQuery`1')[T](DbEcSelect_T_#Dapper_TQuery_DbEcSelect_T__T 'DbEasyConnect.DbEcSelect&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/DbEasyConnect.TQuery-1 'DbEasyConnect.TQuery`1') &#129106; [DbEasyConnect.TQueryGet&lt;](TQueryGet_T_ 'DbEasyConnect.TQueryGet&lt;T&gt;')[T](DbEcSelect_T_#Dapper_TQuery_DbEcSelect_T__T 'DbEasyConnect.DbEcSelect&lt;T&gt;.T')[&gt;](TQueryGet_T_ 'DbEasyConnect.TQueryGet&lt;T&gt;') &#129106; DbEcSelect&lt;T&gt;  

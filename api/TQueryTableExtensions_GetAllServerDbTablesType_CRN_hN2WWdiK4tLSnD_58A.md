@@ -1,14 +1,14 @@
-#### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery').[TQueryTableExtensions](TQueryTableExtensions 'Dapper.TQuery.TQueryTableExtensions')
+#### [DbEasyConnect](Home 'Home')
+### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect').[TQueryTableExtensions](TQueryTableExtensions 'DbEasyConnect.TQueryTableExtensions')
 ## TQueryTableExtensions.GetAllServerDbTablesType(TQueryDatabase) Method
 Returns a list of all table defenitions from the server database.
 ```csharp
-public static System.Collections.Generic.Dictionary<string,object> GetAllServerDbTablesType(this Dapper.TQuery.TQueryDatabase tQuery);
+public static System.Collections.Generic.Dictionary<string,object> GetAllServerDbTablesType(this DbEasyConnect.TQueryDatabase tQuery);
 ```
 #### Parameters
 <a name='Dapper_TQuery_TQueryTableExtensions_GetAllServerDbTablesType(Dapper_TQuery_TQueryDatabase)_tQuery'></a>
-`tQuery` [TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase')  
-An [TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase') to get all database tables and their fields.
+`tQuery` [TQueryDatabase](TQueryDatabase 'DbEasyConnect.TQueryDatabase')  
+An [TQueryDatabase](TQueryDatabase 'DbEasyConnect.TQueryDatabase') to get all database tables and their fields.
   
 #### Returns
 [System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')  

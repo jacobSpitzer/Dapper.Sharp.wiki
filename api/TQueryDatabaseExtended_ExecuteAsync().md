@@ -1,5 +1,5 @@
-#### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery').[TQueryDatabaseExtended](TQueryDatabaseExtended 'Dapper.TQuery.TQueryDatabaseExtended')
+#### [DbEasyConnect](Home 'Home')
+### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect').[TQueryDatabaseExtended](TQueryDatabaseExtended 'DbEasyConnect.TQueryDatabaseExtended')
 ## TQueryDatabaseExtended.ExecuteAsync() Method
 Execute TQuery SQL command asynchronously using Task.
 ```csharp

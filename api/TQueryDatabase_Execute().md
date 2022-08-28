@@ -1,5 +1,5 @@
-#### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery').[TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase')
+#### [DbEasyConnect](Home 'Home')
+### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect').[TQueryDatabase](TQueryDatabase 'DbEasyConnect.TQueryDatabase')
 ## TQueryDatabase.Execute() Method
 Execute TQuery SQL command.
 ```csharp

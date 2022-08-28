@@ -1,23 +1,23 @@
-#### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery')
+#### [DbEasyConnect](Home 'Home')
+### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect')
 ## TQueryExecute&lt;T&gt; Class
 ```csharp
-public abstract class TQueryExecute<T> : Dapper.TQuery.TQuery<T>
+public abstract class TQueryExecute<T> : DbEasyConnect.TQuery<T>
 ```
 #### Type parameters
 <a name='Dapper_TQuery_TQueryExecute_T__T'></a>
 `T`  
   
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Dapper.TQuery.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1')[T](TQueryExecute_T_#Dapper_TQuery_TQueryExecute_T__T 'Dapper.TQuery.TQueryExecute&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/Dapper.TQuery.TQuery-1 'Dapper.TQuery.TQuery`1') &#129106; TQueryExecute&lt;T&gt;  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [DbEasyConnect.TQuery&lt;](https://docs.microsoft.com/en-us/dotnet/api/DbEasyConnect.TQuery-1 'DbEasyConnect.TQuery`1')[T](TQueryExecute_T_#Dapper_TQuery_TQueryExecute_T__T 'DbEasyConnect.TQueryExecute&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/DbEasyConnect.TQuery-1 'DbEasyConnect.TQuery`1') &#129106; TQueryExecute&lt;T&gt;  
 
 Derived  
-&#8627; [TQueryableCreate&lt;T&gt;](TQueryableCreate_T_ 'Dapper.TQuery.TQueryableCreate&lt;T&gt;')  
-&#8627; [TQueryableDelete&lt;T&gt;](TQueryableDelete_T_ 'Dapper.TQuery.TQueryableDelete&lt;T&gt;')  
-&#8627; [TQueryableUpdate&lt;T&gt;](TQueryableUpdate_T_ 'Dapper.TQuery.TQueryableUpdate&lt;T&gt;')  
+&#8627; [DbEcCreate&lt;T&gt;](DbEcCreate_T_ 'DbEasyConnect.DbEcCreate&lt;T&gt;')  
+&#8627; [DbEcDelete&lt;T&gt;](DbEcDelete_T_ 'DbEasyConnect.DbEcDelete&lt;T&gt;')  
+&#8627; [DbEcUpdate&lt;T&gt;](DbEcUpdate_T_ 'DbEasyConnect.DbEcUpdate&lt;T&gt;')  
 
 | Methods | |
 | :--- | :--- |
-| [Execute()](TQueryExecute_T__Execute() 'Dapper.TQuery.TQueryExecute&lt;T&gt;.Execute()') | Execute TQuery SQL command.  |
-| [ExecuteAsync()](TQueryExecute_T__ExecuteAsync() 'Dapper.TQuery.TQueryExecute&lt;T&gt;.ExecuteAsync()') | Execute TQuery SQL command asynchronously using Task.  |
-| [ToSqlString()](TQueryExecute_T__ToSqlString() 'Dapper.TQuery.TQueryExecute&lt;T&gt;.ToSqlString()') | Returns the TQuery generated Sql command.<br/> To modify the Sql command manually, use the TQueryExtended method, and then use the ModifySqlString or ReplaceInSqlString method.  |
+| [Execute()](TQueryExecute_T__Execute() 'DbEasyConnect.TQueryExecute&lt;T&gt;.Execute()') | Execute TQuery SQL command.  |
+| [ExecuteAsync()](TQueryExecute_T__ExecuteAsync() 'DbEasyConnect.TQueryExecute&lt;T&gt;.ExecuteAsync()') | Execute TQuery SQL command asynchronously using Task.  |
+| [ToSqlString()](TQueryExecute_T__ToSqlString() 'DbEasyConnect.TQueryExecute&lt;T&gt;.ToSqlString()') | Returns the TQuery generated Sql command.<br/> To modify the Sql command manually, use the TQueryExtended method, and then use the ModifySqlString or ReplaceInSqlString method.  |

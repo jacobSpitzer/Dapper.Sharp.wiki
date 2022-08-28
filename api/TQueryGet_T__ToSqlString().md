@@ -1,9 +1,9 @@
-#### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery').[TQueryGet&lt;T&gt;](TQueryGet_T_ 'Dapper.TQuery.TQueryGet&lt;T&gt;')
+#### [DbEasyConnect](Home 'Home')
+### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect').[TQueryGet&lt;T&gt;](TQueryGet_T_ 'DbEasyConnect.TQueryGet&lt;T&gt;')
 ## TQueryGet&lt;T&gt;.ToSqlString() Method
 Returns the TQuery generated Sql command.<br/>
 To modify the Sql command manually, use the TQueryExtended method,
-and then use the [ModifySqlString&lt;Table&gt;(TQueryableExtended&lt;Table&gt;, string)](TQueryStartExtensions_ModifySqlString_9uCqtnJ+ksltiNFspH5SNg 'Dapper.TQuery.TQueryStartExtensions.ModifySqlString&lt;Table&gt;(Dapper.TQuery.TQueryableExtended&lt;Table&gt;, string)') method.
+and then use the [ModifySqlString&lt;Table&gt;(DbEcExtended&lt;Table&gt;, string)](TQueryStartExtensions_ModifySqlString_9uCqtnJ+ksltiNFspH5SNg 'DbEasyConnect.TQueryStartExtensions.ModifySqlString&lt;Table&gt;(DbEasyConnect.DbEcExtended&lt;Table&gt;, string)') method.
 ```csharp
 public string ToSqlString();
 ```

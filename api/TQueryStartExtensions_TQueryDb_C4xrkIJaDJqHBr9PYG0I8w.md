@@ -1,9 +1,9 @@
-#### [Dapper.TQuery](Home 'Home')
-### [Dapper.TQuery](Home#Dapper_TQuery 'Dapper.TQuery').[TQueryStartExtensions](TQueryStartExtensions 'Dapper.TQuery.TQueryStartExtensions')
+#### [DbEasyConnect](Home 'Home')
+### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect').[TQueryStartExtensions](TQueryStartExtensions 'DbEasyConnect.TQueryStartExtensions')
 ## TQueryStartExtensions.TQueryDb&lt;Table&gt;(SqlConnection, SqlDialect) Method
-Initializes a new instance of the [TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase') class.
+Initializes a new instance of the [TQueryDatabase](TQueryDatabase 'DbEasyConnect.TQueryDatabase') class.
 ```csharp
-public static Dapper.TQuery.TQueryDatabase TQueryDb(this SqlConnection sqlConnection, Dapper.TQuery.SqlDialect sqlDialect=Dapper.TQuery.SqlDialect.SqlServer);
+public static DbEasyConnect.TQueryDatabase TQueryDb(this SqlConnection sqlConnection, DbEasyConnect.SqlDialect sqlDialect=DbEasyConnect.SqlDialect.SqlServer);
 ```
 #### Type parameters
 <a name='Dapper_TQuery_TQueryStartExtensions_TQueryDb_Table_(SqlConnection_Dapper_TQuery_SqlDialect)_Table'></a>
@@ -15,11 +15,11 @@ public static Dapper.TQuery.TQueryDatabase TQueryDb(this SqlConnection sqlConnec
 The SqlConnection to be used to connect to the Server Database.
   
 <a name='Dapper_TQuery_TQueryStartExtensions_TQueryDb_Table_(SqlConnection_Dapper_TQuery_SqlDialect)_sqlDialect'></a>
-`sqlDialect` [SqlDialect](SqlDialect 'Dapper.TQuery.SqlDialect')  
-The relevant [SqlDialect](SqlDialect 'Dapper.TQuery.SqlDialect') for the current database. Available options: SQL Server, MySQL, Oracle, SQLite, and PostgreSQL.
+`sqlDialect` [SqlDialect](SqlDialect 'DbEasyConnect.SqlDialect')  
+The relevant [SqlDialect](SqlDialect 'DbEasyConnect.SqlDialect') for the current database. Available options: SQL Server, MySQL, Oracle, SQLite, and PostgreSQL.
 these are all different databases that have their own slightly different SQL dialects. 
-If no dialect was given, the default dialect [SqlServer](SqlDialect#Dapper_TQuery_SqlDialect_SqlServer 'Dapper.TQuery.SqlDialect.SqlServer') will be used.
+If no dialect was given, the default dialect [SqlServer](SqlDialect#Dapper_TQuery_SqlDialect_SqlServer 'DbEasyConnect.SqlDialect.SqlServer') will be used.
   
 #### Returns
-[TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase')  
-An [TQueryDatabase](TQueryDatabase 'Dapper.TQuery.TQueryDatabase') instanse which will be used to modify the Database table defenitions with TQuery method extensions.
+[TQueryDatabase](TQueryDatabase 'DbEasyConnect.TQueryDatabase')  
+An [TQueryDatabase](TQueryDatabase 'DbEasyConnect.TQueryDatabase') instanse which will be used to modify the Database table defenitions with TQuery method extensions.
