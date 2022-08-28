@@ -17,7 +17,7 @@ and then:
 // Create a SqlConnection
 var con = new SqlConnection("Server=YOUR.SERVER.COM; Database=DATABASE_NAME; User ID=USER_ID;Password=*******; Trusted_Connection=False; MultipleActiveResultSets=True");
 // Get all records from the Sample Table
-con.TQuery<Sample>().GetAll();          
+con.DbEc<Sample>().GetAll();          
 ```
 
 ## TQueryStartExtensions Class

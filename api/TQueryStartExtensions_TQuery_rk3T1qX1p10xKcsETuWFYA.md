@@ -3,7 +3,7 @@
 ## TQueryStartExtensions.TQuery&lt;Table&gt;(SqlConnection, SqlDialect) Method
 Initializes a new instance of the [DbEc&lt;T&gt;](DbEc_T_ 'DbEasyConnect.DbEc&lt;T&gt;') class when taken a class type that contains the [Table] attribute.
 ```csharp
-public static DbEasyConnect.DbEc<Table> TQuery<Table>(this SqlConnection sqlConnection, DbEasyConnect.SqlDialect sqlDialect=DbEasyConnect.SqlDialect.SqlServer);
+public static DbEasyConnect.DbEc<Table> DbEc<Table>(this SqlConnection sqlConnection, DbEasyConnect.SqlDialect sqlDialect=DbEasyConnect.SqlDialect.SqlServer);
 ```
 #### Type parameters
 <a name='Dapper_TQuery_TQueryStartExtensions_TQuery_Table_(SqlConnection_Dapper_TQuery_SqlDialect)_Table'></a>

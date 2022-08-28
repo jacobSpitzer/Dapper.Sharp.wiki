@@ -3,7 +3,7 @@
 ## DbEcBool&lt;T&gt; Class
 An [DbEcBool&lt;T&gt;](DbEcBool_T_ 'DbEasyConnect.DbEcBool&lt;T&gt;') instanse which will be used for the 'Boolean' method extensions.
 ```csharp
-public class DbEcBool<T> : DbEasyConnect.TQuery<T>
+public class DbEcBool<T> : DbEasyConnect.DbEc<T>
 ```
 #### Type parameters
 <a name='Dapper_TQuery_DbEcBool_T__T'></a>

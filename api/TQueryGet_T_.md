@@ -2,7 +2,7 @@
 ### [DbEasyConnect](Home#Dapper_TQuery 'DbEasyConnect')
 ## TQueryGet&lt;T&gt; Class
 ```csharp
-public abstract class TQueryGet<T> : DbEasyConnect.TQuery<T>
+public abstract class TQueryGet<T> : DbEasyConnect.DbEc<T>
 ```
 #### Type parameters
 <a name='Dapper_TQuery_TQueryGet_T__T'></a>
